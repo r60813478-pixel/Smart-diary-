@@ -1,0 +1,6 @@
+{
+  "name": "Smart Diary",
+  "description": "A private digital diary featuring 100 wallpapers, PIN, pattern, and password locks with 3 security questions, plus original custom emojis for chatting and typing.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
